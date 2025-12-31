@@ -13,7 +13,7 @@ body {
   font-family: system-ui;
   color: #555;
   background-color: #f7f7f7;
-
+  
   display: flex;
   align-items: center;
   justify-content: center;
@@ -26,43 +26,38 @@ body {
   align-items: center;
   padding: 20px;
 }
-
-.container--form {
+.container--form{
   display: flex;
   justify-content: center;
   align-items: center;
   padding: 4rem;
   min-width: 500px;
-
-  & form {
+  & form{
     width: 100%;
   }
-
-  & label {
-    display: block;
-    text-align: center;
-    font-size: 15px;
-  }
-
-  & input {
-    display: block;
-    margin-top: 10px;
-    padding: 10px;
-    padding-left: 12px;
-    border-radius: 3px;
-    border: 1px solid transparent;
-    transition: outline 0.5s;
-    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1), 0 0 0 0.5px #1212;
-    width: 100%;
-
-    &:focus-within {
-      outline: 0.5px solid inherit;
-      outline-color: #038d55;
-      outline-offset: -2px;
-    }
+& label{
+  display: block;
+  text-align: center;
+  font-size: 15px;
+}
+& input{
+  display: block;
+  margin-top: 10px;
+  padding: 10px;
+  padding-left: 12px;
+  border-radius: 3px;
+  border: 1px solid transparent;
+  transition: outline .5s ;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1), 0 0 0 .5px #1212;
+  width: 100%;
+  &:focus-within{
+   
+    outline: .5px solid inherit;
+    outline-color: #038d55;
+    outline-offset: -2px;
   }
 }
-
+}
 .countries {
   /* margin-bottom: 8rem; */
   display: flex;
@@ -71,39 +66,24 @@ body {
   opacity: 0;
   transition: opacity 1s;
 
-  @media (max-width: 768px) {
-    flex-direction: column;
-    align-items: center;
-    & .country {
-      width: 20rem;
-    }
+ @media (max-width: 768px){
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+ }
 
-    & .country__img {
-      width: 20rem;
-      height: 12rem;
-    }
-
-    & .images img.parallel {
-      width: 20rem;
-      margin: 1rem;
-      border: 3rem solid white;
-      box-shadow: 0 2rem 5rem 1rem rgba(0, 0, 0, 0.1);
-    }
-  }
 }
 
-@media (max-width: 768px) {
-  .container--form {
+ @media (max-width: 768px){
+.container--form{
+min-width: 330px;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  width: 90%;
 
-    justify-content: center;
-    align-items: center;
-    padding: 2rem;
-    min-width: 300px;
-
-    & form {
-      width: 100%;
   }
-}
+ }
 
 .country {
   background-color: #fff;
