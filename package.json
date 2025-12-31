@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "dev": "node script.js --watch",
+    "dev2": "nodemon challeng--destructuring.js --watch"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
